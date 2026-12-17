@@ -5,6 +5,7 @@
 **All-in-one Windows utility to set up, flash, test and diagnose DMA FPGA cards.**
 
 [![Download](https://img.shields.io/github/v/release/Razzerlmao/RazzosxTool-Releases?label=Download&style=for-the-badge)](https://github.com/Razzerlmao/RazzosxTool-Releases/releases/latest)
+[![Changelog](https://img.shields.io/badge/Changelog-see%20what's%20new-2ea44f?style=for-the-badge)](CHANGELOG.md)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6?style=for-the-badge&logo=windows)
 
 </div>
@@ -30,6 +31,10 @@ It supports **Xilinx Series-7 FPGA DMA cards (Artix-7 35T / 75T / 100T)** connec
 | **Settings** | Dark/light theme, language, and one-click installers for the required drivers (FTDI D3XX, CH347/CH341, Visual C++ Redistributables, DirectX). |
 
 **Languages:** English, Español, Français, हिन्दी, 中文.
+
+## What's new
+
+See the [**changelog**](CHANGELOG.md) for everything that has been added to the tool, version by version.
 
 ## Requirements
 
